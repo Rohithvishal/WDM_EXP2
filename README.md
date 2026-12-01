@@ -44,6 +44,9 @@ G40,high,yes,excellent,yes
 ### OUTPUT:
 
 
+<img width="681" height="737" alt="Screenshot 2026-10-31 141240(1)" src="https://github.com/user-attachments/assets/c36fbec1-e9ee-4e3c-a081-4238d157e5a4" />
+
+
 ### Procedure for Association Rules:
 1) Open Start -> Programs -> Accessories -> Notepad
 2) Open explorer.
@@ -54,4 +57,13 @@ G40,high,yes,excellent,yes
 
 ### OUTPUT:
 
+<img width="1913" height="1017" alt="Screenshot 2026-10-31 141501" src="https://github.com/user-attachments/assets/07f0c060-428c-48c5-99f6-08499bb5bddb" />
+
+
+
+<img width="1915" height="891" alt="Screenshot 2026-10-31 141517" src="https://github.com/user-attachments/assets/5711dcd5-68b3-4cd0-aaca-f51e08ab7620" />
+
+
 ### RESULT: 
+
+Thus the associate rules for the employee dataset was generated successfully using Apriori Algorithm.
